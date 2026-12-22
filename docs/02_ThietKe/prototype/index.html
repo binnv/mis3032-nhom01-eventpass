@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventPass – M3: Đăng ký và vé QR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <header class="site-header no-print">
+      <div class="container header-inner">
+        <a href="#/su-kien" class="brand" aria-label="Trang chủ EventPass">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              <path d="M14 14h3v3h-3z"></path>
+              <path d="M20 14v.01"></path>
+              <path d="M14 20h3"></path>
+              <path d="M20 17v3"></path>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>EventPass</strong>
+            <span class="brand-tag">Đăng ký &amp; vé QR</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Điều hướng chính" id="desktop-nav"></nav>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="drawer-backdrop no-print" id="mobile-drawer-backdrop" hidden></div>
+    <aside class="mobile-drawer no-print" id="mobile-drawer" aria-label="Menu di động" hidden>
+      <div class="drawer-head">
+        <strong>EventPass – M3</strong>
+        <button type="button" class="icon-btn" id="mobile-drawer-close" aria-label="Đóng menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-nav-content" class="mobile-nav-content"></div>
+    </aside>
+
+    <main class="container main-content" id="main-content" tabindex="-1"></main>
+
+    <footer class="site-footer no-print">
+      <div class="container footer-inner">
+        <p><strong>EventPass</strong> · Module M3 – Đăng ký và vé QR (Nhóm 1, MIS3032).</p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop no-print" id="ticket-modal-backdrop" hidden>
+    <div class="modal-sheet" id="ticket-modal" role="dialog" aria-modal="true" aria-labelledby="ticket-modal-title">
+      <div class="modal-sheet-header">
+        <div>
+          <h2 id="ticket-modal-title">Vé QR điện tử</h2>
+          <p class="muted text-sm" id="ticket-modal-subtitle"></p>
+        </div>
+        <button type="button" class="icon-btn" id="ticket-modal-close" aria-label="Đóng cửa sổ vé QR">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-sheet-body" id="ticket-modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast-container no-print" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="qr.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
