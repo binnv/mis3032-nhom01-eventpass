@@ -1,0 +1,23 @@
+# Thư viện
+node_modules/
+
+# Bí mật: không bao giờ đưa lên GitHub
+.env
+.env.local
+.env.*.local
+
+# Build và cache
+.next/
+out/
+dist/
+build/
+coverage/
+
+# Log
+*.log
+npm-debug.log*
+
+# Hệ điều hành và editor
+.DS_Store
+Thumbs.db
+.vscode/
