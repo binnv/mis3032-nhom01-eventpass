@@ -1,13 +1,14 @@
 # EventPass – quy tắc cho AI
 
 ## Bối cảnh
-- Đọc docs/project-context.md và docs/user-stories-M1.md trước khi làm.
-- Dự án học phần MIS3032, Nhóm 1. Mình (Bin) phụ trách module M1: đăng nhập, người dùng, phân quyền, đơn vị tổ chức.
+- Đọc docs/00_QuanLy/project-context.md và docs/01_PhanTich/user-stories-M1.md trước khi làm.
+- Dự án học phần MIS3032, Nhóm 1. Mình (Bin, VT1 – PM) phụ trách module M1: đăng nhập, người dùng, phân quyền, đơn vị tổ chức.
+- Cấu trúc thư mục tài liệu: docs/00_QuanLy, 01_PhanTich, 02_ThietKe, 03_FS, 04_Test, 05_Release, 06_AI_Log, 07_BaoCao.
 
 ## Quy tắc làm việc
 - Chỉ làm module M1; không đụng vào code của M2–M5.
 - Không bịa tính năng ngoài User Stories. Thông báo lỗi dùng đúng nguyên văn trong Acceptance Criteria.
-- Mã BR, REQ, US phải theo quy ước trong docs/project-context.md.
+- Mã BR, REQ, US phải theo quy ước trong docs/00_QuanLy/project-context.md.
 - Không commit key hay mật khẩu; dùng .env.local và đảm bảo nó nằm trong .gitignore.
 - Dùng dữ liệu giả, không dùng dữ liệu cá nhân thật.
 - Sau mỗi thay đổi, giải thích ngắn: đã sửa file nào, vì sao.
