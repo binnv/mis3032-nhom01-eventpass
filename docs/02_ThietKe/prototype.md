@@ -1,7 +1,10 @@
 # Prototype – Module M3 (Đăng ký và vé QR)
 
 Người viết: Trần Thị Mỹ Cơ (VT3 – UI/UX Designer + Frontend). Prototype báo cáo lần 1 chạy trực tiếp tại `docs/02_ThietKe/prototype/index.html` (mở trên trình duyệt, không cần backend hay cài đặt); ảnh chụp màn hình bản cuối lưu tại `docs/05_Release/hinh/` ở Báo cáo lần 2.
+<<<<<<< HEAD
 - **Link chạy thử (GitHub Pages):** https://binnv.github.io/mis3032-nhom01-eventpass/02_ThietKe/prototype/
+=======
+>>>>>>> 79a26f8 (docs: update 02_ThietKe)
 
 ## Prompt đã dùng (Antigravity, 22/12/2026)
 
