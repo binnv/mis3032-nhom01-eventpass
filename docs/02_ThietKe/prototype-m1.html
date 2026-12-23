@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EventPass – Prototype M1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./prototype/styles.css">
   <style>
     .m1-tabs { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
@@ -14,9 +17,6 @@
     .m1-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
     .m1-demo { margin-top:16px; }
     .m1-inline { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-    .m1-status-active { background:var(--color-success-soft); color:var(--color-success-dark); }
-    .m1-status-locked { background:var(--color-error-soft); color:var(--color-error-dark); }
-    .m1-status-inactive { background:var(--color-surface-subtle); color:var(--color-text-muted); }
     .m1-alert-slot { margin:12px 0; }
     .m1-forbidden { max-width:560px; margin:24px auto; }
     @media (max-width:767px) { .m1-grid { grid-template-columns:1fr; } }
@@ -24,7 +24,7 @@
 </head>
 <body>
   <div id="app-shell">
-    <header class="site-header">
+    <header class="site-header no-print">
       <div class="container header-inner">
         <a class="brand" href="#" aria-label="EventPass M1">
           <span class="brand-mark" aria-hidden="true">E</span>
@@ -36,7 +36,7 @@
     <main class="main-content container">
       <h1>Giao diện quản trị M1</h1>
       <p class="muted">Dữ liệu minh họa, không kết nối API.</p>
-      <nav class="m1-tabs" role="tablist" aria-label="Màn hình M1">
+      <nav class="m1-tabs no-print" role="tablist" aria-label="Màn hình M1">
         <button class="m1-tab" type="button" role="tab" aria-selected="true" aria-controls="screen-login" data-tab="screen-login">1. Đăng nhập</button>
         <button class="m1-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-users" data-tab="screen-users">2. Người dùng</button>
         <button class="m1-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-user-form" data-tab="screen-user-form">3. Tạo/Sửa người dùng</button>
@@ -73,9 +73,9 @@
           <div id="user-results" class="table-card-view">
             <table class="data-table"><thead><tr><th>Email</th><th>Họ tên</th><th>Vai trò</th><th>Đơn vị</th><th>Trạng thái</th></tr></thead>
               <tbody id="user-rows">
-                <tr data-role="ADMIN" data-org="EVT-HN"><td data-label="Email">admin@eventpass.local</td><td data-label="Họ tên">Quản trị viên mẫu</td><td data-label="Vai trò"><span class="badge badge-primary">ADMIN</span></td><td data-label="Đơn vị">EVT-HN</td><td data-label="Trạng thái"><span class="badge m1-status-active">ACTIVE</span></td></tr>
-                <tr data-role="ORGANIZER" data-org="EVT-DN"><td data-label="Email">organizer1@eventpass.local</td><td data-label="Họ tên">Ban tổ chức Đà Nẵng</td><td data-label="Vai trò"><span class="badge badge-neutral">ORGANIZER</span></td><td data-label="Đơn vị">EVT-DN</td><td data-label="Trạng thái"><span class="badge m1-status-active">ACTIVE</span></td></tr>
-                <tr data-role="CHECKIN_STAFF" data-org="EVT-HCM"><td data-label="Email">checkin1@eventpass.local</td><td data-label="Họ tên">Nhân viên check-in mẫu</td><td data-label="Vai trò"><span class="badge badge-neutral">CHECKIN_STAFF</span></td><td data-label="Đơn vị">EVT-HCM</td><td data-label="Trạng thái"><span class="badge m1-status-active">ACTIVE</span></td></tr>
+                <tr data-role="ADMIN" data-org="EVT-HN"><td data-label="Email">admin@eventpass.local</td><td data-label="Họ tên">Quản trị viên mẫu</td><td data-label="Vai trò"><span class="badge badge-primary">ADMIN</span></td><td data-label="Đơn vị">EVT-HN</td><td data-label="Trạng thái"><span class="badge badge-success">ACTIVE</span></td></tr>
+                <tr data-role="ORGANIZER" data-org="EVT-DN"><td data-label="Email">organizer1@eventpass.local</td><td data-label="Họ tên">Ban tổ chức Đà Nẵng</td><td data-label="Vai trò"><span class="badge badge-neutral">ORGANIZER</span></td><td data-label="Đơn vị">EVT-DN</td><td data-label="Trạng thái"><span class="badge badge-success">ACTIVE</span></td></tr>
+                <tr data-role="CHECKIN_STAFF" data-org="EVT-HCM"><td data-label="Email">checkin1@eventpass.local</td><td data-label="Họ tên">Nhân viên check-in mẫu</td><td data-label="Vai trò"><span class="badge badge-neutral">CHECKIN_STAFF</span></td><td data-label="Đơn vị">EVT-HCM</td><td data-label="Trạng thái"><span class="badge badge-success">ACTIVE</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -122,9 +122,9 @@
           <div class="page-header"><div><span class="breadcrumb">M1 / Đơn vị tổ chức</span><h2>Danh mục đơn vị tổ chức</h2></div><div class="page-header-actions"><button class="btn btn-primary" type="button">Thêm đơn vị</button></div></div>
           <div id="org-alert" class="m1-alert-slot" aria-live="polite"></div>
           <div class="table-card-view"><table class="data-table"><thead><tr><th>Mã</th><th>Tên đơn vị</th><th>Email liên hệ</th><th>Trạng thái</th><th>Thao tác</th></tr></thead><tbody>
-            <tr><td data-label="Mã">EVT-HN</td><td data-label="Tên đơn vị">Đơn vị Hà Nội mẫu</td><td data-label="Email liên hệ">hn@example.test</td><td data-label="Trạng thái"><span class="badge m1-status-active">Hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
-            <tr><td data-label="Mã">EVT-DN</td><td data-label="Tên đơn vị">Đơn vị Đà Nẵng mẫu</td><td data-label="Email liên hệ">dn@example.test</td><td data-label="Trạng thái"><span class="badge m1-status-inactive">Ngừng hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
-            <tr><td data-label="Mã">EVT-HCM</td><td data-label="Tên đơn vị">Đơn vị TP. Hồ Chí Minh mẫu</td><td data-label="Email liên hệ">hcm@example.test</td><td data-label="Trạng thái"><span class="badge m1-status-active">Hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
+            <tr><td data-label="Mã">EVT-HN</td><td data-label="Tên đơn vị">Đơn vị Hà Nội mẫu</td><td data-label="Email liên hệ">hn@example.test</td><td data-label="Trạng thái"><span class="badge badge-success">Hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
+            <tr><td data-label="Mã">EVT-DN</td><td data-label="Tên đơn vị">Đơn vị Đà Nẵng mẫu</td><td data-label="Email liên hệ">dn@example.test</td><td data-label="Trạng thái"><span class="badge badge-neutral">Ngừng hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
+            <tr><td data-label="Mã">EVT-HCM</td><td data-label="Tên đơn vị">Đơn vị TP. Hồ Chí Minh mẫu</td><td data-label="Email liên hệ">hcm@example.test</td><td data-label="Trạng thái"><span class="badge badge-success">Hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
           </tbody></table></div>
           <div class="m1-demo"><p class="font-semibold">Demo trạng thái đơn vị</p><div class="btn-row">
             <button class="btn btn-secondary" type="button" data-message="E-M1-08">Xóa đơn vị đã có sự kiện · E-M1-08</button>
@@ -135,7 +135,7 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer"><div class="container footer-inner"><p>EventPass · Prototype tĩnh M1 · Dữ liệu giả</p></div></footer>
+    <footer class="site-footer no-print"><div class="container footer-inner"><p>EventPass · Prototype tĩnh M1 · Dữ liệu giả</p></div></footer>
   </div>
   <script>
     (() => {
