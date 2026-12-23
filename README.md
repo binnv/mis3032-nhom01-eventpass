@@ -52,5 +52,5 @@ Kỳ 2 năm học 2026–2027.
 
 ## Liên kết làm việc nhóm
 
-- **Google Drive:** [Bin điền link]
-- **GitHub Projects:** [Bin điền link]
+- **Google Drive:** https://drive.google.com/drive/folders/1HslbOEcNrq1JimQ-4s5iR1c0wax0X3Bw?usp=sharing
+- **GitHub Projects:** https://github.com/users/binnv/projects/1
