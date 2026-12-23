@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventPass – M3: Đăng ký và vé QR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="khung-ung-dung">
+    <header class="dau-trang khong-in">
+      <div class="khung dau-trang-noi-dung">
+        <a href="#/su-kien" class="thuong-hieu" aria-label="Trang chủ EventPass">
+          <span class="logo-bieu-tuong" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              <path d="M14 14h3v3h-3z"></path>
+              <path d="M20 14v.01"></path>
+              <path d="M14 20h3"></path>
+              <path d="M20 17v3"></path>
+            </svg>
+          </span>
+          <span class="chu-thuong-hieu">
+            <strong>EventPass</strong>
+            <span class="nhan-phu-thuong-hieu">Đăng ký &amp; vé QR</span>
+          </span>
+        </a>
+
+        <nav class="dieu-huong-may-tinh" aria-label="Điều hướng chính" id="dieu-huong-may-tinh"></nav>
+
+        <button type="button" class="nut-bieu-tuong nut-menu-di-dong" id="nut-menu-di-dong" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="ngan-keo-di-dong">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="lop-phu-menu khong-in" id="lop-phu-menu" hidden></div>
+    <aside class="ngan-keo-di-dong khong-in" id="ngan-keo-di-dong" aria-label="Menu di động" hidden>
+      <div class="dau-ngan-keo">
+        <strong>EventPass – M3</strong>
+        <button type="button" class="nut-bieu-tuong" id="nut-dong-menu" aria-label="Đóng menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="noi-dung-nav-di-dong" class="noi-dung-nav-di-dong"></div>
+    </aside>
+
+    <main class="khung noi-dung-chinh" id="noi-dung-chinh" tabindex="-1"></main>
+
+    <footer class="chan-trang khong-in">
+      <div class="khung chan-trang-noi-dung">
+        <p><strong>EventPass</strong> · Module M3 – Đăng ký và vé QR (Nhóm 1, MIS3032).</p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="lop-phu khong-in" id="lop-phu-ve" hidden>
+    <div class="hop-thoai" id="hop-thoai-ve" role="dialog" aria-modal="true" aria-labelledby="tieu-de-hop-thoai-ve">
+      <div class="dau-hop-thoai">
+        <div>
+          <h2 id="tieu-de-hop-thoai-ve">Vé QR điện tử</h2>
+          <p class="phu chu-nho" id="phu-de-hop-thoai-ve"></p>
+        </div>
+        <button type="button" class="nut-bieu-tuong" id="nut-dong-hop-thoai-ve" aria-label="Đóng cửa sổ vé QR">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="than-hop-thoai" id="than-hop-thoai-ve"></div>
+    </div>
+  </div>
+
+  <div class="khung-toast khong-in" id="khung-toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="qr.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
