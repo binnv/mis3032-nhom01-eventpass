@@ -27,13 +27,13 @@ Người tham dự không cần tài khoản đăng nhập; họ đăng ký qua 
 
 | Mã | Quy tắc | Ví dụ |
 | --- | --- | --- |
-| BR-M1-01 | Mật khẩu tối thiểu 8 ký tự, có cả chữ và số | abc12345 hợp lệ; abcdefgh hoặc 12345678 bị từ chối |
-| BR-M1-02 | Đăng nhập sai 5 lần liên tiếp thì khóa tài khoản 15 phút | Sai lần thứ 5 lúc 09:00 thì đăng nhập lại được sau 09:15 |
-| BR-M1-03 | Email là duy nhất trong hệ thống | Đã có an@due.edu.vn thì không tạo thêm tài khoản cùng email |
-| BR-M1-04 | Mỗi người dùng thuộc đúng một vai trò và một đơn vị tổ chức | Ban tổ chức đơn vị A không thấy sự kiện của đơn vị B |
-| BR-M1-05 | Không xóa đơn vị đã có sự kiện; chỉ được chuyển sang trạng thái Ngừng hoạt động | Đơn vị có 3 sự kiện thì chỉ được tắt, không được xóa |
-| BR-M1-06 | Tên đơn vị tổ chức dài 2–100 ký tự và không trùng trong hệ thống | Nhập 1 ký tự hoặc trùng tên đơn vị đã có đều bị từ chối |
-| BR-M1-07 | Tài khoản ở trạng thái Khóa/Ngừng hoạt động không được đăng nhập | Tài khoản bị Admin khóa thì đăng nhập đúng mật khẩu vẫn bị chặn |
+| BR-32 | Mật khẩu tối thiểu 8 ký tự, có cả chữ và số | abc12345 hợp lệ; abcdefgh hoặc 12345678 bị từ chối |
+| BR-33 | Đăng nhập sai 5 lần liên tiếp thì khóa tài khoản 15 phút | Sai lần thứ 5 lúc 09:00 thì đăng nhập lại được sau 09:15 |
+| BR-26 | Email là duy nhất trong hệ thống | Đã có an@due.edu.vn thì không tạo thêm tài khoản cùng email |
+| BR-34 | Mỗi người dùng thuộc đúng một vai trò và một đơn vị tổ chức | Ban tổ chức đơn vị A không thấy sự kiện của đơn vị B |
+| BR-35 | Không xóa đơn vị đã có sự kiện; chỉ được chuyển sang trạng thái Ngừng hoạt động | Đơn vị có 3 sự kiện thì chỉ được tắt, không được xóa |
+| BR-36 | Tên đơn vị tổ chức dài 2–100 ký tự và không trùng trong hệ thống | Nhập 1 ký tự hoặc trùng tên đơn vị đã có đều bị từ chối |
+| BR-37 | Tài khoản ở trạng thái Khóa/Ngừng hoạt động không được đăng nhập | Tài khoản bị Admin khóa thì đăng nhập đúng mật khẩu vẫn bị chặn |
 
 ## 5. Data model
 
@@ -81,7 +81,7 @@ Dùng Supabase Postgres theo decision-log D-02. Không có bảng Session (JWT s
 | E-M1-06 | Nhân viên check-in mở trang ngoài quyền | Bạn không có quyền truy cập | 403 |
 | E-M1-07 | Xóa đơn vị đã có sự kiện | Đơn vị đã có sự kiện, chỉ có thể ngừng hoạt động | 409 |
 | E-M1-08 | Tên đơn vị trống hoặc chỉ có 1 ký tự | Vui lòng nhập tên đơn vị từ 2 đến 100 ký tự | 400 |
-| E-M1-09 | Sửa tên đơn vị bị trùng | CẦN XÁC NHẬN | 409 |
+| E-M1-09 | Sửa tên đơn vị bị trùng | Tên đơn vị đã tồn tại. Vui lòng nhập tên khác. | 409 |
 | E-M1-10 | Người dùng tạo thành công | Đã tạo người dùng | 201 |
 
 ## 8. Truy vết

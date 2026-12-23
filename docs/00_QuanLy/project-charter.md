@@ -30,6 +30,7 @@ EventPass tổ chức khoảng 4 hội thảo mỗi tháng và nhận đăng ký
 | MT-03 | Có báo cáo tham dự ngay sau sự kiện | Thời gian có báo cáo (đăng ký, tham dự, vắng) | Chưa có báo cáo tự động | < 5 phút sau khi kết thúc check-in |
 | MT-04 | Tổng hợp phản hồi nhanh bằng AI | Thời gian tổng hợp phản hồi 1 sự kiện | ~1 ngày (CẦN XÁC NHẬN) | < 10 phút |
 | MT-05 | Kiểm soát quyền truy cập | Số trường hợp truy cập sai quyền lọt qua trong bộ test phân quyền | Chưa kiểm soát | 0 |
+| MT-06 | Thời gian đăng nhập đến trang chủ | Giây | Chưa đo | < 3 giây (mục tiêu của nhóm, chưa xác nhận với doanh nghiệp) |
 
 ## 3. Phạm vi
 
