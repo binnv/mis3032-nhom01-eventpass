@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EventPass – Prototype M1</title>
+  <link rel="stylesheet" href="./prototype/styles.css">
+  <style>
+    .m1-tabs { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+    .m1-tab { min-height:44px; padding:8px 14px; border:1px solid var(--color-border); border-radius:var(--radius-pill); background:var(--color-card); color:var(--color-text); font:inherit; font-weight:600; cursor:pointer; }
+    .m1-tab[aria-selected="true"] { border-color:var(--color-primary); background:var(--color-primary-soft); color:var(--color-primary); }
+    .m1-screen[hidden] { display:none; }
+    .m1-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .m1-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .m1-demo { margin-top:16px; }
+    .m1-inline { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .m1-status-active { background:var(--color-success-soft); color:var(--color-success-dark); }
+    .m1-status-locked { background:var(--color-error-soft); color:var(--color-error-dark); }
+    .m1-status-inactive { background:var(--color-surface-subtle); color:var(--color-text-muted); }
+    .m1-alert-slot { margin:12px 0; }
+    .m1-forbidden { max-width:560px; margin:24px auto; }
+    @media (max-width:767px) { .m1-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div id="app-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="EventPass M1">
+          <span class="brand-mark" aria-hidden="true">E</span>
+          <span class="brand-text"><strong>EventPass</strong><span class="brand-tag">Prototype M1</span></span>
+        </a>
+        <span class="muted text-sm">Đăng nhập · Người dùng · Đơn vị tổ chức</span>
+      </div>
+    </header>
+    <main class="main-content container">
+      <h1>Giao diện quản trị M1</h1>
+      <p class="muted">Dữ liệu minh họa, không kết nối API.</p>
+      <nav class="m1-tabs" role="tablist" aria-label="Màn hình M1">
+        <button class="m1-tab" type="button" role="tab" aria-selected="true" aria-controls="screen-login" data-tab="screen-login">1. Đăng nhập</button>
+        <button class="m1-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-users" data-tab="screen-users">2. Người dùng</button>
+        <button class="m1-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-user-form" data-tab="screen-user-form">3. Tạo/Sửa người dùng</button>
+        <button class="m1-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-403" data-tab="screen-403">4. Trang 403</button>
+        <button class="m1-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-orgs" data-tab="screen-orgs">5. Đơn vị tổ chức</button>
+      </nav>
+
+      <section class="m1-screen" id="screen-login" role="tabpanel">
+        <div class="card">
+          <div class="page-header"><div><span class="breadcrumb">M1 / Đăng nhập</span><h2>Đăng nhập hệ thống</h2></div></div>
+          <div id="login-alert" class="m1-alert-slot" aria-live="polite"></div>
+          <div class="alert alert-info m1-demo"><div class="alert-content"><strong>Tài khoản demo</strong><ul class="mb-0"><li>admin@eventpass.local / Eventpass123 (ADMIN)</li><li>organizer1@eventpass.local / Eventpass123 (ORGANIZER)</li><li>checkin1@eventpass.local / Eventpass123 (CHECKIN_STAFF)</li></ul></div></div>
+            <div class="form-field"><label class="form-label" for="login-email">Email</label><input class="input" id="login-email" type="email" placeholder="admin@eventpass.local" autocomplete="username"></div>
+            <div class="form-field"><label class="form-label" for="login-password">Mật khẩu</label><input class="input" id="login-password" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password"></div>
+            <div class="m1-actions"><button class="btn btn-primary" type="submit">Đăng nhập</button></div>
+          </form>
+          <div class="m1-demo"><p class="font-semibold">Demo trạng thái đăng nhập</p>
+            <div class="btn-row">
+              <button class="btn btn-secondary" type="button" data-message="E-M1-01">Sai mật khẩu · E-M1-01</button>
+              <button class="btn btn-secondary" type="button" data-message="E-M1-02">Khóa tạm 15 phút · E-M1-02</button>
+              <button class="btn btn-secondary" type="button" data-message="E-M1-03">Tài khoản bị khóa · E-M1-03</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="m1-screen" id="screen-users" role="tabpanel" hidden>
+        <div class="card">
+          <div class="page-header"><div><span class="breadcrumb">M1 / Người dùng</span><h2>Danh sách người dùng</h2></div><div class="page-header-actions"><button class="btn btn-primary" type="button" data-open="screen-user-form">Tạo người dùng</button></div></div>
+          <div class="filter-bar">
+            <div class="form-field"><label class="form-label" for="filter-role">Lọc theo vai trò</label><select class="select" id="filter-role"><option value="">Tất cả vai trò</option><option>ADMIN</option><option>ORGANIZER</option><option>CHECKIN_STAFF</option></select></div>
+            <div class="form-field"><label class="form-label" for="filter-org">Lọc theo đơn vị</label><select class="select" id="filter-org"><option value="">Tất cả đơn vị</option><option>EVT-HN</option><option>EVT-DN</option><option>EVT-HCM</option></select></div>
+          </div>
+          <div id="user-results" class="table-card-view">
+            <table class="data-table"><thead><tr><th>Email</th><th>Họ tên</th><th>Vai trò</th><th>Đơn vị</th><th>Trạng thái</th></tr></thead>
+              <tbody id="user-rows">
+                <tr data-role="ADMIN" data-org="EVT-HN"><td data-label="Email">admin@eventpass.local</td><td data-label="Họ tên">Quản trị viên mẫu</td><td data-label="Vai trò"><span class="badge badge-primary">ADMIN</span></td><td data-label="Đơn vị">EVT-HN</td><td data-label="Trạng thái"><span class="badge m1-status-active">ACTIVE</span></td></tr>
+                <tr data-role="ORGANIZER" data-org="EVT-DN"><td data-label="Email">organizer1@eventpass.local</td><td data-label="Họ tên">Ban tổ chức Đà Nẵng</td><td data-label="Vai trò"><span class="badge badge-neutral">ORGANIZER</span></td><td data-label="Đơn vị">EVT-DN</td><td data-label="Trạng thái"><span class="badge m1-status-active">ACTIVE</span></td></tr>
+                <tr data-role="CHECKIN_STAFF" data-org="EVT-HCM"><td data-label="Email">checkin1@eventpass.local</td><td data-label="Họ tên">Nhân viên check-in mẫu</td><td data-label="Vai trò"><span class="badge badge-neutral">CHECKIN_STAFF</span></td><td data-label="Đơn vị">EVT-HCM</td><td data-label="Trạng thái"><span class="badge m1-status-active">ACTIVE</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div id="users-empty" class="state-panel" hidden><div class="state-icon" aria-hidden="true">⌕</div><h3>Không tìm thấy người dùng</h3><p class="muted mb-0">Thử đổi bộ lọc vai trò hoặc đơn vị.</p></div>
+        </div>
+      </section>
+
+      <section class="m1-screen" id="screen-user-form" role="tabpanel" hidden>
+        <div class="card">
+          <div class="page-header"><div><span class="breadcrumb">M1 / Người dùng / Tạo hoặc sửa</span><h2>Tạo/Sửa người dùng</h2></div></div>
+          <div id="user-form-alert" class="m1-alert-slot" aria-live="polite"></div>
+          <form id="user-form">
+            <div class="m1-grid">
+              <div class="form-field"><label class="form-label" for="user-email">Email</label><input class="input" id="user-email" type="email" placeholder="ten@example.test"></div>
+              <div class="form-field"><label class="form-label" for="user-password">Mật khẩu</label><input class="input" id="user-password" type="password" placeholder="Tối thiểu 8 ký tự, gồm chữ và số"></div>
+              <div class="form-field"><label class="form-label" for="user-name">Họ tên</label><input class="input" id="user-name" type="text" placeholder="Họ tên mẫu"></div>
+              <div class="form-field"><label class="form-label" for="user-phone">Số điện thoại (không bắt buộc)</label><input class="input" id="user-phone" type="tel" placeholder="Không bắt buộc"></div>
+              <div class="form-field"><label class="form-label" for="user-role">Vai trò</label><select class="select" id="user-role"><option>ADMIN</option><option>ORGANIZER</option><option>CHECKIN_STAFF</option></select></div>
+              <div class="form-field"><label class="form-label" for="user-org">Đơn vị tổ chức</label><select class="select" id="user-org"><option>EVT-HN</option><option>EVT-DN</option><option>EVT-HCM</option></select></div>
+            </div>
+            <div class="form-field"><label class="form-label" for="user-status">Trạng thái</label><select class="select" id="user-status"><option>ACTIVE</option><option>LOCKED</option></select></div>
+            <div class="btn-row"><button class="btn btn-primary" type="submit">Lưu người dùng</button><button class="btn btn-secondary" type="button" id="clear-user-form">Làm trống biểu mẫu</button></div>
+          </form>
+          <div class="m1-demo"><p class="font-semibold">Demo thông báo · User Stories M1</p><div class="btn-row">
+            <button class="btn btn-secondary" type="button" data-message="E-M1-04">Tạo thành công · E-M1-04</button>
+            <button class="btn btn-secondary" type="button" data-message="E-M1-05">Email trùng · E-M1-05</button>
+            <button class="btn btn-secondary" type="button" data-message="E-M1-06">Mật khẩu yếu · E-M1-06</button>
+          </div></div>
+        </div>
+      </section>
+
+      <section class="m1-screen" id="screen-403" role="tabpanel" hidden>
+        <div class="state-panel m1-forbidden">
+          <div class="state-icon" aria-hidden="true">403</div>
+          <h2>Không có quyền truy cập</h2>
+          <div class="alert alert-error"><div class="alert-content">Bạn không có quyền truy cập</div></div>
+          <p class="muted">Mã lỗi E-M1-07</p>
+          <button class="btn btn-primary" type="button" data-open="screen-login">Quay lại đăng nhập</button>
+        </div>
+      </section>
+
+      <section class="m1-screen" id="screen-orgs" role="tabpanel" hidden>
+        <div class="card">
+          <div class="page-header"><div><span class="breadcrumb">M1 / Đơn vị tổ chức</span><h2>Danh mục đơn vị tổ chức</h2></div><div class="page-header-actions"><button class="btn btn-primary" type="button">Thêm đơn vị</button></div></div>
+          <div id="org-alert" class="m1-alert-slot" aria-live="polite"></div>
+          <div class="table-card-view"><table class="data-table"><thead><tr><th>Mã</th><th>Tên đơn vị</th><th>Email liên hệ</th><th>Trạng thái</th><th>Thao tác</th></tr></thead><tbody>
+            <tr><td data-label="Mã">EVT-HN</td><td data-label="Tên đơn vị">Đơn vị Hà Nội mẫu</td><td data-label="Email liên hệ">hn@example.test</td><td data-label="Trạng thái"><span class="badge m1-status-active">Hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
+            <tr><td data-label="Mã">EVT-DN</td><td data-label="Tên đơn vị">Đơn vị Đà Nẵng mẫu</td><td data-label="Email liên hệ">dn@example.test</td><td data-label="Trạng thái"><span class="badge m1-status-inactive">Ngừng hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
+            <tr><td data-label="Mã">EVT-HCM</td><td data-label="Tên đơn vị">Đơn vị TP. Hồ Chí Minh mẫu</td><td data-label="Email liên hệ">hcm@example.test</td><td data-label="Trạng thái"><span class="badge m1-status-active">Hoạt động</span></td><td data-label="Thao tác"><button class="btn btn-secondary btn-sm" type="button">Sửa</button></td></tr>
+          </tbody></table></div>
+          <div class="m1-demo"><p class="font-semibold">Demo trạng thái đơn vị</p><div class="btn-row">
+            <button class="btn btn-secondary" type="button" data-message="E-M1-08">Xóa đơn vị đã có sự kiện · E-M1-08</button>
+            <button class="btn btn-secondary" type="button" data-message="E-M1-09">Tên không hợp lệ · E-M1-09</button>
+            <button class="btn btn-secondary" type="button" data-message="E-M1-10">Thông báo khác · E-M1-10</button>
+            <button class="btn btn-secondary" type="button" data-message="ORG-DUP">Tên trùng · CẦN XÁC NHẬN</button>
+          </div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><p>EventPass · Prototype tĩnh M1 · Dữ liệu giả</p></div></footer>
+  </div>
+  <script>
+    (() => {
+      const messages = {
+        'E-M1-01': ['alert-error', 'Email hoặc mật khẩu không đúng'],
+        'E-M1-02': ['alert-warning', 'Tài khoản tạm khóa, vui lòng thử lại sau 15 phút'],
+        'E-M1-03': ['alert-error', 'Tài khoản đã bị khóa'],
+        'E-M1-04': ['alert-success', 'Đã tạo người dùng'],
+        'E-M1-05': ['alert-error', 'Email đã được sử dụng'],
+        'E-M1-06': ['alert-error', 'Mật khẩu tối thiểu 8 ký tự, gồm cả chữ và số'],
+        'E-M1-07': ['alert-error', 'Bạn không có quyền truy cập'],
+        'E-M1-08': ['alert-warning', 'Đơn vị đã có sự kiện, chỉ có thể ngừng hoạt động'],
+        'E-M1-09': ['alert-error', 'Vui lòng nhập tên đơn vị từ 2 đến 100 ký tự'],
+        'E-M1-10': ['alert-info', 'CẦN XÁC NHẬN thông báo cho trạng thái này'],
+        'ORG-DUP': ['alert-warning', 'CẦN XÁC NHẬN câu thông báo trùng tên đơn vị']
+      };
+      const slots = {
+        'E-M1-01': 'login-alert', 'E-M1-02': 'login-alert', 'E-M1-03': 'login-alert',
+        'E-M1-04': 'user-form-alert', 'E-M1-05': 'user-form-alert', 'E-M1-06': 'user-form-alert',
+        'E-M1-07': 'login-alert', 'E-M1-08': 'org-alert', 'E-M1-09': 'org-alert', 'E-M1-10': 'org-alert', 'ORG-DUP': 'org-alert'
+      };
+      const tabs = [...document.querySelectorAll('.m1-tab')];
+      function openScreen(id) {
+        document.querySelectorAll('.m1-screen').forEach(screen => { screen.hidden = screen.id !== id; });
+        tabs.forEach(tab => tab.setAttribute('aria-selected', String(tab.dataset.tab === id)));
+      }
+      function showMessage(code) {
+        const slot = document.getElementById(slots[code]);
+        const data = messages[code];
+        if (!slot || !data) return;
+        slot.innerHTML = `<div class="alert ${data[0]}"><div class="alert-content"><strong>${code}</strong> · ${data[1]}</div></div>`;
+      }
+      tabs.forEach(tab => tab.addEventListener('click', () => openScreen(tab.dataset.tab)));
+      document.querySelectorAll('[data-open]').forEach(button => button.addEventListener('click', () => openScreen(button.dataset.open)));
+      document.querySelectorAll('[data-message]').forEach(button => button.addEventListener('click', () => showMessage(button.dataset.message)));
+      const demoAccounts = [
+        { email: 'admin@eventpass.local', password: 'Eventpass123', role: 'ADMIN' },
+        { email: 'organizer1@eventpass.local', password: 'Eventpass123', role: 'ORGANIZER' },
+        { email: 'checkin1@eventpass.local', password: 'Eventpass123', role: 'CHECKIN_STAFF' }
+      ];
+      document.getElementById('login-form').addEventListener('submit', event => {
+        event.preventDefault();
+        const email = document.getElementById('login-email').value.trim().toLowerCase();
+        const password = document.getElementById('login-password').value;
+        const account = demoAccounts.find(item => item.email === email && item.password === password);
+        if (!account) {
+          showMessage('E-M1-01');
+          return;
+        }
+        document.getElementById('auth-feedback').innerHTML = '<div class="alert alert-success"><div class="alert-content">Đăng nhập thành công</div></div>';
+        openScreen(account.role === 'ADMIN' ? 'screen-users' : 'screen-403');
+      });
+      document.getElementById('user-form').addEventListener('submit', event => { event.preventDefault(); showMessage('E-M1-04'); });
+      document.getElementById('clear-user-form').addEventListener('click', () => { document.getElementById('user-form').reset(); document.getElementById('user-form-alert').innerHTML = ''; });
+      const filterRole = document.getElementById('filter-role');
+      const filterOrg = document.getElementById('filter-org');
+      function filterUsers() {
+        let visible = 0;
+        document.querySelectorAll('#user-rows tr').forEach(row => {
+          const match = (!filterRole.value || row.dataset.role === filterRole.value) && (!filterOrg.value || row.dataset.org === filterOrg.value);
+          row.hidden = !match;
+          if (match) visible++;
+        });
+        document.getElementById('user-results').hidden = visible === 0;
+        document.getElementById('users-empty').hidden = visible !== 0;
+      }
+      filterRole.addEventListener('change', filterUsers);
+      filterOrg.addEventListener('change', filterUsers);
+    })();
+  </script>
+</body>
+</html>
