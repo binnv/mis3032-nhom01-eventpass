@@ -66,9 +66,9 @@ Vấn đề đang gặp (CẦN XÁC NHẬN số liệu):
 
 (Chưa có. BA điền khi chốt. Dán bảng REQ và BR vào đây để AI luôn dùng bản mới nhất.)
 
-## 9. Công nghệ dự kiến (CẦN XÁC NHẬN)
+## 9. Công nghệ đã chốt theo D-02
 
-Frontend React/Next.js; backend và CSDL Supabase (PostgreSQL); deploy Vercel; AI qua API của OpenAI, Gemini hoặc Claude. Chỉ dùng web, chạy được trên điện thoại.
+Frontend React/Next.js; backend và CSDL Supabase (PostgreSQL, Auth, Storage); deploy Vercel. Không dùng Prisma/SQLite. AI qua API của OpenAI, Gemini hoặc Claude. Chỉ dùng web, chạy được trên điện thoại.
 
 ## 10. Quy tắc cho AI khi làm việc với nhóm
 

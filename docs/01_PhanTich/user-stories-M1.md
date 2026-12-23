@@ -21,6 +21,7 @@ BR-M1-04	Mỗi người dùng thuộc đúng một vai trò và một đơn vị
 BR-M1-05	Không xóa đơn vị đã có sự kiện; chỉ được chuyển sang trạng thái Ngừng hoạt động	Đơn vị có 3 sự kiện thì chỉ được tắt, không được xóa
 BR-M1-06	Tên đơn vị tổ chức dài 2–100 ký tự và không trùng trong hệ thống	Nhập 1 ký tự hoặc trùng tên đơn vị đã có đều bị từ chối
 BR-M1-07	Tài khoản ở trạng thái Khóa/Ngừng hoạt động không được đăng nhập	Tài khoản bị Admin khóa thì đăng nhập đúng mật khẩu vẫn bị chặn
+BR-M1-03 tương ứng BR-26 trong business-rules.md. Các BR-M1-01, 02, 04, 05, 06, 07 chưa có mã BR chung tương ứng, chờ BA xác nhận.
 
 3. User Stories
 US-M1-01 – Đăng nhập
@@ -57,11 +58,12 @@ Thông báo không có quyền	Trang 403	US-M1-03
 Danh mục đơn vị tổ chức	Có dữ liệu, rỗng, lỗi trùng tên, lỗi khi xóa đơn vị đã có sự kiện, trạng thái Ngừng hoạt động	US-M1-04
 
 5. Truy vết sơ bộ
-Story	Business Rule	Màn hình	Mã REQ (chờ BA chốt)
-US-M1-01	BR-M1-02, BR-M1-07	Đăng nhập	REQ-M1-01 (tạm)
-US-M1-02	BR-M1-01, BR-M1-03, BR-M1-07	Danh sách và form người dùng	REQ-M1-02 (tạm)
-US-M1-03	BR-M1-04	Trang 403, danh sách sự kiện	REQ-M1-03 (tạm)
-US-M1-04	BR-M1-05, BR-M1-06	Danh mục đơn vị tổ chức	REQ-M1-04 (tạm)
+Story	Business Rule	Màn hình	Mã REQ
+US-M1-01	BR-M1-02, BR-M1-07	Đăng nhập	REQ-02
+US-M1-02	BR-M1-01, BR-M1-03, BR-M1-07	Danh sách và form người dùng	REQ-03
+US-M1-03	BR-M1-04	Trang 403, danh sách sự kiện	REQ-01
+US-M1-04	BR-M1-05, BR-M1-06	Danh mục đơn vị tổ chức	REQ-04
+Mã REQ theo requirements.md của BA; An xác nhận lại mapping.
 
 6. Ghi chú phối hợp nhóm và AI Usage Log
 •	Phối hợp với BA (An – M2): Chốt lại mã REQ-xx, BR-xx chung cho toàn nhóm; thống nhất thuật ngữ “đơn vị tổ chức”, “sự kiện”, “phiên”, “vé QR” với M2 (An), M3 (Cơ), M4 (Huân).

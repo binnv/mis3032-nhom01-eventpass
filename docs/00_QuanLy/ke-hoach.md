@@ -7,7 +7,7 @@ Kế hoạch 6 tuần. Trạng thái cập nhật ngày 22/12/2026; Bin cập nh
 | 1 | 19/12 – 25/12 | Khởi động, phân tích, thiết kế | Chốt vai trò, repo, bảng công việc, project-context, Charter | Bin | Xong (Charter đang rà soát) |
 | | | | Quy trình AS-IS/TO-BE, REQ, BR | An | Đang làm |
 | | | | Design system, prototype bấm được | Cơ | Đang làm |
-| | | | Kiến trúc, ERD, danh sách API, khung Next.js + Prisma trên repo | Huân | Đang làm |
+| | | | Kiến trúc, ERD, danh sách API, khung Next.js + Supabase trên repo | Huân | Đang làm |
 | | | | Test Plan, thiết kế tính năng AI, 10 tình huống mẫu | Đạt | Đang làm |
 | | | | User Stories + mockup module của mỗi người | Cả nhóm | Đang làm |
 | | 24/12 23:59 | **Hạn nộp bài lần 1** | | Cả nhóm | |
