@@ -14,7 +14,7 @@ Người viết: Nguyễn Đăng An (BA). Phiên bản 22/12/2026. Quy tắc do 
 | BR-08 | Sự kiện mới được tạo có trạng thái DRAFT | Lưu sự kiện mới lúc 10:00 → trạng thái DRAFT | Chưa có | Chưa có |
 | BR-09 | Chỉ sự kiện DRAFT mới được chuyển sang PUBLISHED | Sự kiện đã CANCELLED, bấm công bố → từ chối | Chưa có | Chưa có |
 | BR-10 | Sự kiện CANCELLED không thể chỉnh sửa hoặc công bố lại | EVT-003 đã hủy, sửa sức chứa 80 → 100: từ chối | Chưa có | Chưa có |
-| BR-11 | Chỉ người dùng được phân quyền quản lý sự kiện mới được thao tác | Tài khoản Người tham dự tạo sự kiện → 403 | Chưa có | Chưa có |
+| BR-11 | Chỉ người dùng được phân quyền quản lý sự kiện mới được thao tác | Tài khoản Nhân viên check-in tạo sự kiện → 403 | Chưa có | Chưa có |
 | BR-12 | Sửa thời gian sự kiện không được làm phiên nằm ngoài khung giờ | Có phiên 09:00–10:00, đổi giờ bắt đầu sự kiện thành 09:30 → từ chối | Chưa có | Chưa có |
 | BR-13 | Không xóa phiên cuối cùng của sự kiện PUBLISHED | Còn 1 phiên, bấm xóa → từ chối | Chưa có | Chưa có |
 | BR-14 | Sức chứa mới không nhỏ hơn số đã đăng ký | Đã đăng ký 50, sửa thành 40 → từ chối | Chưa có | Chưa có |
@@ -35,3 +35,10 @@ Người viết: Nguyễn Đăng An (BA). Phiên bản 22/12/2026. Quy tắc do 
 | BR-29 | Đăng ký phải có họ tên và email đúng định dạng, không cần tài khoản | Email “an.test.vn” → từ chối | Chưa có | Chưa có |
 | BR-30 | Các phiên trong cùng sự kiện được phép trùng giờ | Phiên A và B cùng 09:00–10:00 → hợp lệ | Chưa có | Chưa có |
 | BR-31 | Mỗi sự kiện phải thuộc đúng 1 đơn vị tổ chức | Chưa chọn đơn vị → không lưu | Chưa có | Chưa có |
+| BR-32 | Mật khẩu tối thiểu 8 ký tự, có cả chữ và số | “abc12345” → được; “abc123” hoặc “12345678” → từ chối | Chưa có | Chưa có |
+| BR-33 | Đăng nhập sai 5 lần liên tiếp thì khóa 15 phút | Sai lần 5 lúc 09:00 → nhập đúng lúc 09:10 vẫn bị từ chối, 09:15 được đăng nhập | Chưa có | Chưa có |
+| BR-34 | Mỗi user thuộc đúng 1 vai trò và 1 đơn vị tổ chức | Tạo user chưa chọn đơn vị → không lưu | Chưa có | Chưa có |
+| BR-35 | Không xóa đơn vị đã có sự kiện, chỉ chuyển Ngừng hoạt động | Đơn vị có 1 sự kiện, bấm xóa → từ chối | Chưa có | Chưa có |
+| BR-36 | Tên đơn vị dài 2–100 ký tự, không trùng | Tên 1 ký tự hoặc 101 ký tự → từ chối | Chưa có | Chưa có |
+| BR-37 | Tài khoản Khóa hoặc Ngừng hoạt động không đăng nhập được | Tài khoản đang Khóa, nhập đúng mật khẩu → từ chối | Chưa có | Chưa có |
+| BR-38 | Ban tổ chức và Nhân viên check-in chỉ xem, thao tác sự kiện thuộc đơn vị mình (Ban tổ chức gồm cả báo cáo) | Ban tổ chức đơn vị A gọi API sự kiện của đơn vị B → 403 | Chưa có | Chưa có |
