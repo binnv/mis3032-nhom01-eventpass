@@ -12,4 +12,6 @@
 
 | 23/12/2026 | Xử lý góp ý BA, hoàn thiện mockup M1, bảng truy vết và kịch bản báo cáo | Codex | Đối chiếu mapping BR/REQ; đưa ảnh M1 vào mockup; lập bảng truy vết và kịch bản báo cáo 5 phút | Cập nhật tài liệu truy vết, mockup và kịch bản theo yêu cầu | Kiểm tra mapping, đủ 5 ảnh và đường dẫn nhúng; rà nội dung các tài liệu trước khi lưu | docs/00_QuanLy/truy-vet.md, docs/02_ThietKe/M1/mockup-M1.md, docs/05_Release/hinh/M1/, docs/07_BaoCao/kich-ban-bao-cao.md |
 
+| 24/12/2026 | Làm tài liệu VT4/M4 sau khi Huân ngừng tham gia | Codex | Dựa form WashGo để viết ERD/API/kiến trúc/US-M4/FS-M4, giữ công nghệ Supabase | Tạo 5 file; đánh dấu nhiều chỗ CẦN BA XÁC NHẬN | Rà không lẫn bảng WashGo; đối chiếu REQ-21..23, BR-18..21, 28, 38 khớp requirements/business-rules; ghi rõ các câu E-M4 chờ An chốt | docs/02_ThietKe/ERD.md, API.md, kien-truc.md; docs/01_PhanTich/user-stories-M4.md; docs/03_FS/FS-M4.md |
+
 **Bài học:** AI viết tài liệu nhanh nhưng dễ sai mốc thời gian và phân việc so với đề (đặt ERD và API sai tuần), và tự đặt số liệu giả định khi thiếu dữ liệu thật. Mỗi tài liệu AI viết phải đối chiếu lại với đề và bài mẫu, và số chưa có nguồn phải đánh dấu CẦN XÁC NHẬN thay vì dùng như số thật.

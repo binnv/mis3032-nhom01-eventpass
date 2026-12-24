@@ -10,6 +10,7 @@ Kế hoạch 6 tuần. Trạng thái cập nhật ngày 22/12/2026; Bin cập nh
 | | | | Kiến trúc, ERD, danh sách API, khung Next.js + Supabase trên repo | Bin (kiêm VT4) | Đang làm |
 | | | | Test Plan, thiết kế tính năng AI, 10 tình huống mẫu | Đạt | Đang làm |
 | | | | User Stories + mockup module của mỗi người | Cả nhóm | Đang làm |
+| | 24/12/2026 | | Tạo ERD, API, kiến trúc, user-stories-M4, FS-M4 | Bin (kiêm VT4) | Xong |
 | | 24/12 23:59 | **Hạn nộp bài lần 1** | | Cả nhóm | |
 | 2 | 26/12 – 01/01 | Báo cáo lần 1, code luồng chính | **26/12: Báo cáo lần 1** | Cả nhóm | |
 | | | | M1: đăng nhập, phiên, middleware, phân quyền | Bin | Chưa bắt đầu |
