@@ -33,9 +33,9 @@ Người viết: Trần Thị Mỹ Cơ (VT3 – UI/UX Designer + Frontend). Prot
 | Mục tiêu responsive | Ghi `360–430px` | Ghi rõ **`390px`** |
 
 ## Cập nhật đồng bộ (24/12/2026)
-- **Tra cứu vé (`BR-32`):** Bổ sung mã `BR-32` cho `#/tra-cuu`; nếu 1 email đăng ký nhiều sự kiện khác nhau thì hiển thị toàn bộ vé tương ứng.
+- **Tra cứu vé (`BR-39`):** Bổ sung mã `BR-39` cho `#/tra-cuu`; nếu 1 email đăng ký nhiều sự kiện khác nhau thì hiển thị toàn bộ vé tương ứng.
 - **Đơn vị tổ chức, SĐT và cỡ chữ:** Hiển thị đơn vị tổ chức (`BR-31`); SĐT là tùy chọn, nếu có nhập thì kiểm tra 10 chữ số bắt đầu bằng `0` (đã đồng bộ vào `BR-29`); cỡ chữ cơ bản `16px` (`Be Vietnam Pro`, `#2563EB`, nút ≥ `44px`).
 - **Ẩn/hiện sự kiện `DRAFT` và `CANCELLED`:** Danh sách `#/su-kien` chỉ hiện sự kiện `PUBLISHED` (ẩn `DRAFT` và `CANCELLED`); nếu mở thẳng link `#/su-kien/{maSuKien}` của sự kiện `CANCELLED` hoặc đã qua giờ bắt đầu thì khóa form và báo rõ lý do.
-- **Chọn phiên & Tải vé/In vé:** *(chỉnh lại cho khớp code thực tế: bắt buộc chọn ít nhất 1 phiên hay tùy chọn)*; nút "Tải vé/In vé" hỗ trợ tải hoặc in vé qua trình duyệt.
+- **Chọn phiên & Tải vé/In vé:** Bắt buộc chọn ít nhất 1 phiên trước khi đăng ký; nút "Tải vé/In vé" hỗ trợ tải hoặc in vé qua trình duyệt.
 - **Trạng thái giao diện:** Prototype tĩnh thể hiện trạng thái thành công, rỗng và lỗi *(không mô phỏng trạng thái loading)*.
 - **Mã `EVT-003`:** Trong prototype M3, `EVT-003` là sự kiện `PUBLISHED` rỗng (`0/40`); ví dụ sự kiện `CANCELLED` ở `BR-10` trong `business-rules.md` đã đổi sang `EVT-004`.
