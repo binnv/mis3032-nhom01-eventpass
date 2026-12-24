@@ -5,3 +5,4 @@
 | D-01 | 20/12/2026 | Đổi vai trò: Bin VT1, An VT2, Cơ VT3, Huân VT4, Đạt VT5 | [Bin điền lý do thật mà nhóm đã thống nhất] | Giữ danh sách dự kiến ban đầu (Huân VT1, An VT2, Cơ VT3, Bin VT4, Đạt VT5) | Cả nhóm |
 | D-02 | 22/12/2026 | Next.js + Supabase (PostgreSQL, Auth, Storage); deploy Vercel | Giống bài mẫu giảng viên đưa; chạy được ngay không cần cài CSDL | Next.js + Prisma; SQLite/PostgreSQL | Huân (VT4) – cả nhóm thống nhất |
 | D-03 | 23/12/2026 | Tách mockup-M1.md và prototype-m1.html vào thư mục riêng docs/02_ThietKe/M1/ | Tránh lẫn với design-system và prototype chung/M3 của VT3; giữ gọn docs/02_ThietKe; thuận tiện gộp giao diện ở BC2 | Để chung thư mục docs/02_ThietKe cùng cấp với file của VT3; hoặc gộp ngay vào prototype.md chung | Bin (VT1) – thống nhất với Cơ (VT3) |
+| D-04 | 24/12/2026 | Mockup M1 dùng ảnh Figma/Drive, bỏ HTML rời | Dùng ảnh mockup M1 trong tài liệu và báo cáo | Tiếp tục giữ prototype HTML rời | Cơ đề xuất, Bin thực hiện |

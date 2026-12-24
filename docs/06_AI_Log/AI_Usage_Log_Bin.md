@@ -10,4 +10,6 @@
 
 | 23/12/2026 | Làm lại mockup và prototype M1 theo design system v1 của Cơ | Codex | Đọc user-stories-M1, FS-M1, design-system, prototype/styles.css; tạo mockup-M1.md và prototype-m1.html tĩnh 5 tab | Tạo 2 file; lúc đầu dùng class tiếng Việt không khớp styles.css và form đăng nhập chưa có tài khoản demo | Đổi sang class thật trong styles.css + CSS bù nhỏ; thêm 3 tài khoản demo @eventpass.local, logic chuyển tab theo vai trò | docs/02_ThietKe/mockup-M1.md, docs/02_ThietKe/prototype-m1.html |
 
+| 23/12/2026 | Xử lý góp ý BA, hoàn thiện mockup M1, bảng truy vết và kịch bản báo cáo | Codex | Đối chiếu mapping BR/REQ; đưa ảnh M1 vào mockup; lập bảng truy vết và kịch bản báo cáo 5 phút | Cập nhật tài liệu truy vết, mockup và kịch bản theo yêu cầu | Kiểm tra mapping, đủ 5 ảnh và đường dẫn nhúng; rà nội dung các tài liệu trước khi lưu | docs/00_QuanLy/truy-vet.md, docs/02_ThietKe/M1/mockup-M1.md, docs/05_Release/hinh/M1/, docs/07_BaoCao/kich-ban-bao-cao.md |
+
 **Bài học:** AI viết tài liệu nhanh nhưng dễ sai mốc thời gian và phân việc so với đề (đặt ERD và API sai tuần), và tự đặt số liệu giả định khi thiếu dữ liệu thật. Mỗi tài liệu AI viết phải đối chiếu lại với đề và bài mẫu, và số chưa có nguồn phải đánh dấu CẦN XÁC NHẬN thay vì dùng như số thật.
