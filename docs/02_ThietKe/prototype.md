@@ -16,11 +16,11 @@ Người viết: Trần Thị Mỹ Cơ (VT3 – UI/UX Designer + Frontend). Prot
 
 | # | Màn hình | Đường dẫn | Người dùng | Ảnh |
 | --- | --- | --- | --- | --- |
-| 1 | Danh sách sự kiện | `#/su-kien` | Người tham dự | Bổ sung ở BC lần 2 |
-| 2 | Chi tiết sự kiện và đăng ký | `#/su-kien/{maSuKien}` | Người tham dự | Bổ sung ở BC lần 2 |
-| 3 | Vé QR điện tử | `#/ve/{maVe}` | Người tham dự | Bổ sung ở BC lần 2 |
-| 4 | Tra cứu vé | `#/tra-cuu` | Người tham dự | Bổ sung ở BC lần 2 |
-| 5 | Danh sách đăng ký | `#/quan-ly/dang-ky` | Ban tổ chức | Bổ sung ở BC lần 2 |
+| 1 | Danh sách sự kiện | /su-kien | Người tham dự | Bổ sung ở BC lần 2 |
+| 2 | Chi tiết sự kiện và đăng ký | su-kien/{maSuKien}` | Người tham dự | Bổ sung ở BC lần 2 |
+| 3 | Vé QR điện tử | /ve/{maVe} | Người tham dự | Bổ sung ở BC lần 2 |
+| 4 | Tra cứu vé | /tra-cuu` | Người tham dự | Bổ sung ở BC lần 2 |
+| 5 | Danh sách đăng ký | /quan-ly/dang-ky | Ban tổ chức | Bổ sung ở BC lần 2 |
 
 ## Thay đổi sau khi đồng bộ tài liệu BA (VT2 – 22/12/2026)
 

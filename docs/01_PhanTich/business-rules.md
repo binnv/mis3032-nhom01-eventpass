@@ -43,3 +43,5 @@ Người viết: Nguyễn Đăng An (BA). Phiên bản 22/12/2026. Quy tắc do 
 | BR-37 | Tài khoản Khóa hoặc Ngừng hoạt động không đăng nhập được | Tài khoản đang Khóa, nhập đúng mật khẩu → từ chối | Chưa có | Chưa có |
 | BR-38 | Ban tổ chức và Nhân viên check-in chỉ xem, thao tác sự kiện thuộc đơn vị mình (Ban tổ chức gồm cả báo cáo) | Ban tổ chức đơn vị A gọi API sự kiện của đơn vị B → 403 | Chưa có | Chưa có |
 | BR-39 | Người tham dự tra cứu lại vé bằng email hoặc mã vé; nếu 1 email có nhiều đăng ký ở các sự kiện khác nhau thì hiển thị toàn bộ vé tương ứng | Tra cứu bằng mã vé không tồn tại → báo không tìm thấy | Chưa có | Chưa có |
+| BR-40 | Khi đăng ký sự kiện có phiên, người tham dự phải chọn ít nhất 1 phiên hợp lệ | Chưa chọn phiên nào, bấm Hoàn tất đăng ký → từ chối | Chưa có | Chưa có |
+| BR-41 | Mở trực tiếp liên kết sự kiện `CANCELLED`, đã hết chỗ hoặc đã qua giờ bắt đầu phải khóa form đăng ký và hiển thị lý do | Truy cập thẳng link `EVT-004` (`CANCELLED`) → ẩn/khóa nút gửi, báo rõ lý do | Chưa có | Chưa có |
