@@ -34,3 +34,9 @@
 
 Các cuộc họp tiếp theo sẽ được cập nhật thêm vào cuối file này.
 Biên bản này do Bin ghi, cả nhóm xác nhận qua nhóm chat.
+
+## 5. Biên bản họp ngày 24/12/2026
+
+- **Nội dung:** Huân ngừng tham gia nhóm từ ngày 24/12/2026.
+- **Quyết định:** Bin nhận kiêm nhiệm VT4 – Backend + DevOps và module M4 – Check-in và báo cáo (D-05).
+- **Thông báo:** Nhóm đã thông báo giảng viên về việc Huân ngừng tham gia và phương án chuyển giao.

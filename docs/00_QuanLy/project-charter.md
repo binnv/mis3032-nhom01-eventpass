@@ -9,6 +9,8 @@
 | Thời gian | 19/12/2026 – 30/01/2027 (6 tuần) |
 | Phiên bản | 0.2 – 22/12/2026 |
 
+> Cập nhật 24/12/2026: Huân ngừng tham gia; chuyển giao VT4 + M4 cho Bin (D-05).
+
 > Các số liệu ghi **CẦN XÁC NHẬN** là giả định của nhóm, chưa có xác nhận từ doanh nghiệp. Sửa lại khi có thông tin thật.
 
 ## 1. Vấn đề

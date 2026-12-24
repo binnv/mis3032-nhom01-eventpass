@@ -45,7 +45,7 @@ Các mức mục tiêu là do nhóm đặt ra làm tiêu chí nghiệm thu, chư
 | M1 | Đăng nhập, người dùng, phân quyền, đơn vị tổ chức | Bin (VT1 – PM) |
 | M2 | Sự kiện và phiên | An (VT2 – BA) |
 | M3 | Đăng ký và vé QR | Cơ (VT3 – UI/UX + Frontend) |
-| M4 | Check-in và báo cáo | Huân (VT4 – Backend + DevOps) |
+| M4 | Check-in và báo cáo | Bin (VT1 – PM) kiêm nhiệm (Huân ngừng tham gia từ 24/12/2026) |
 | M5 | AI tổng hợp phản hồi, soạn email truyền thông | Đạt (VT5 – QA + AI Engineer) |
 
 ## 6. Thuật ngữ

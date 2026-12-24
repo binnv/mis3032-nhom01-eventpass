@@ -10,6 +10,8 @@ Nhóm 5 người, mỗi người giữ 1 vai trò chung và tự làm trọn 1 m
 | Nguyễn Viết Gia Huân | VT4 – Backend + DevOps | M4 – Check-in và báo cáo | Kiến trúc, ERD, API, repo, seed dữ liệu, deploy | 231121514212@due.edu.vn |
 | Lê Viết Đạt | VT5 – QA + AI Engineer | M5 – AI tổng hợp phản hồi, soạn email truyền thông | Test Plan, Test Cases, Test Report, Bug List, đánh giá AI | 241121514108@due.edu.vn |
 
+> Huân (VT4, M4): Ngừng tham gia từ 24/12/2026 (D-05).
+> Bin kiêm VT4 – Backend + DevOps, M4 – Check-in và báo cáo từ 24/12/2026.
 > Đổi vai trò so với danh sách dự kiến ban đầu của môn học: nhóm thống nhất ngày 20/12/2026 (ghi tại decision-log D-01).
 
 ## Quy ước làm việc

@@ -7,10 +7,10 @@ Kỳ 2 năm học 2026–2027.
 
 | Họ tên | MSSV | Vai trò | Module |
 | --- | --- | --- | --- |
-| Nguyễn Văn Bin | 241121514106 | VT1 – Project Manager | M1 – Đăng nhập, người dùng, phân quyền, đơn vị tổ chức |
+| Nguyễn Văn Bin | 241121514106 | VT1 – Project Manager; kiêm VT4 – Backend + DevOps | M1 – Đăng nhập, người dùng, phân quyền, đơn vị tổ chức; kiêm M4 – Check-in và báo cáo từ 24/12/2026 |
 | Nguyễn Đăng An | 241121514101 | VT2 – Business Analyst | M2 – Sự kiện và phiên |
 | Trần Thị Mỹ Cơ | 241121514107 | VT3 – UI/UX + Frontend | M3 – Đăng ký và vé QR |
-| Nguyễn Viết Gia Huân | 231121514212 | VT4 – Backend + DevOps | M4 – Check-in và báo cáo |
+| Nguyễn Viết Gia Huân | 231121514212 | VT4 – Backend + DevOps (ngừng tham gia từ 24/12/2026, D-05) | M4 – Check-in và báo cáo |
 | Lê Viết Đạt | 241121514108 | VT5 – QA + AI Engineer | M5 – AI tổng hợp phản hồi, soạn email truyền thông |
 
 ## Phạm vi hệ thống
