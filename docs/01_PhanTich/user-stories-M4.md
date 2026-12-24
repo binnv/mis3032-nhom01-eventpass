@@ -1,8 +1,8 @@
-# User Stories – M4
+# User Stories – M4 Check-in và báo cáo
 
-Người viết: Bin kiêm VT4
+Người viết: Nguyễn Văn Bin (VT1 – PM, kiêm VT4 – Backend), module M4 – Check-in và báo cáo. Cập nhật 24/12/2026, đồng bộ FS-M4, requirements.md và business-rules.md.
 
-## M4 – Check-in và báo cáo (Bin kiêm VT4)
+Ghi chú căn cứ: REQ-21, REQ-22, REQ-23; BR-19, BR-20, BR-21, BR-28, BR-38; US-M4-01..03. Màn Danh sách check-in là màn phụ trợ thuộc US-M4-02, không tách story riêng. Các câu E-M4-01..06 là đề xuất, chờ BA xác nhận.
 
 **US-M4-01.** Là nhân viên check-in, tôi muốn quét vé QR tại cửa để xác nhận người tham dự nhanh chóng.
 - AC1: Given vé hợp lệ chưa dùng của đúng sự kiện, When quét mã, Then trong dưới 15 giây hiện họ tên và “Check-in thành công”.
@@ -23,8 +23,3 @@ Người viết: Bin kiêm VT4
 - AC2: Given 0 đăng ký, When mở báo cáo, Then hiển thị “Chưa có dữ liệu” (BR-21).
 - AC3: Given đã kết thúc check-in, When mở báo cáo, Then có số liệu trong dưới 5 phút.
 - AC4: Given Ban tổ chức đơn vị A, When mở báo cáo của đơn vị B, Then trả lỗi 403 (BR-38); ADMIN xem được tất cả.
-
-**Ghi chú M4:**
-- Các câu thông báo E-M4-01..06 là đề xuất của M4, chờ BA xác nhận lại (An đã off; đã ghi decision-log).
-- Màn hình Danh sách check-in là màn phụ trợ thuộc US-M4-02, không tách thành User Story riêng.
-- Căn cứ: REQ-21, REQ-22, REQ-23; BR-19, BR-20, BR-21, BR-28, BR-38.
