@@ -77,7 +77,7 @@ Người viết: mỗi thành viên viết story cho module của mình; An rà 
 - AC3: Given điện thoại rộng 390px, When mở vé, Then mã QR nằm gọn trên nền trắng, không tràn ngang, nút cao tối thiểu 44px.
 
 **US-M3-03.** Là người tham dự, tôi muốn tra cứu lại vé để mở lại mã QR khi lỡ đóng trình duyệt.
-- AC1: Given đã có vé, When nhập đúng cả email (không phân biệt hoa thường) và mã vé, Then mở lại được vé QR.
+- AC1: Given đã có vé, When nhập đúng cả email (không phân biệt hoa thường) hoặc mã vé, Then mở lại được vé QR.
 - AC2: Given email hoặc mã vé không khớp, When tra cứu, Then báo “Không tìm thấy vé phù hợp”.
 
 **US-M3-04.** Là nhân viên Ban tổ chức, tôi muốn xem và lọc danh sách đăng ký để theo dõi số người tham dự.
