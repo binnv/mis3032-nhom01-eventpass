@@ -1,4 +1,4 @@
-﻿# Bảng truy vết REQ → User Story → Màn hình/API → Test
+# Bảng truy vết REQ → User Story → Màn hình/API → Test
 
 Người viết: Nguyễn Văn Bin (VT1 – PM). M1 do Bin phụ trách; M4 chuyển từ Huân sang Bin từ 24/12/2026 (D-05). BC1 chưa code; cột kết quả test điền ở BC2. Các chỗ M2/M3/M5 chưa có FS/TC thì ghi rõ 'Dự kiến – chờ FS/TC'.
 
@@ -41,10 +41,9 @@ Người viết: Nguyễn Văn Bin (VT1 – PM). M1 do Bin phụ trách; M4 chuy
 
 | REQ | User Story | Màn hình / API | Business Rule | Test case dự kiến | Kết quả |
 | --- | --- | --- | --- | --- | --- |
-| REQ-21 | US-M4-01 | POST /api/events/:eventId/checkins/scan; Quét QR, Kết quả check-in | BR-19, BR-20, BR-28, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
-| REQ-22 | US-M4-02 | POST /api/events/:eventId/checkins/resolve; Nhập mã thủ công | BR-19, BR-20, BR-28, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
-| REQ-21, REQ-22 | US-M4-03 | GET /api/events/:eventId/checkins; Danh sách check-in | BR-19, BR-20, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
-| REQ-23 | US-M4-04 | GET /api/events/:eventId/report; Báo cáo tham dự | BR-21, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
+| REQ-21 | US-M4-01 | POST /api/events/:eventId/checkins/scan; Quét QR | BR-19, BR-20, BR-28, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
+| REQ-22 | US-M4-02 | POST /api/events/:eventId/checkins/resolve; Nhập mã thủ công, Danh sách check-in (phụ trợ) | BR-19, BR-20, BR-28, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
+| REQ-23 | US-M4-03 | GET /api/events/:eventId/report; Báo cáo tham dự | BR-21, BR-38 | TC-M4 dự kiến | Chưa chạy (BC2) |
 
 ## M5 – Phản hồi, AI và email
 

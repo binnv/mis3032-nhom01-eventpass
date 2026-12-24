@@ -1,6 +1,6 @@
 # FS-M4 – Check-in và báo cáo
 
-**Căn cứ:** REQ-21–REQ-23; BR-19, BR-20, BR-21, BR-28, BR-38; US-M4-01–US-M4-04.  
+**Căn cứ:** REQ-21–REQ-23; BR-19, BR-20, BR-21, BR-28, BR-38; US-M4-01–US-M4-03.  
 **Trạng thái:** Đặc tả dự thảo; thông báo lỗi và một số quyền/schema cần BA xác nhận.
 
 ## 1. Mục tiêu và phạm vi
@@ -30,8 +30,8 @@ M4 ghi nhận check-in vé QR tại sự kiện, hỗ trợ nhập mã vé thủ
 | Quét QR check-in | Chọn/mở sự kiện được giao, đọc vé QR và gửi mã vé để xác minh | US-M4-01 | Dự kiến |
 | Nhập mã vé thủ công | Nhập mã vé khi camera/QR lỗi; chạy cùng quy tắc kiểm tra như quét QR | US-M4-02 | Dự kiến |
 | Kết quả check-in | Trạng thái hợp lệ, đã check-in, mã không hợp lệ hoặc vé thuộc sự kiện khác; hiển thị người tham dự/thời điểm nếu hợp lệ | US-M4-01, US-M4-02 | Dự kiến; nội dung lỗi CẦN BA XÁC NHẬN |
-| Danh sách check-in | Danh sách theo sự kiện, gồm mã vé, người tham dự và thời điểm check-in trong phạm vi quyền | US-M4-03 | Dự kiến |
-| Báo cáo tham dự | Tổng đăng ký, số đã check-in, tỉ lệ vắng; 0 đăng ký hiển thị “Chưa có dữ liệu” | US-M4-04 | Theo REQ-23/BR-21; thời điểm mở báo cáo CẦN BA XÁC NHẬN |
+| Danh sách check-in | Màn hình phụ trợ Danh sách check-in (thuộc US-M4-02); danh sách theo sự kiện, gồm mã vé, người tham dự và thời điểm check-in trong phạm vi quyền | Màn hình phụ trợ M4 | Dự kiến |
+| Báo cáo tham dự | Tổng đăng ký, số đã check-in, tỉ lệ vắng; 0 đăng ký hiển thị “Chưa có dữ liệu” | US-M4-03 | Theo REQ-23/BR-21; thời điểm mở báo cáo CẦN BA XÁC NHẬN |
 
 ## 4. Luồng chính và thông báo
 
@@ -107,9 +107,8 @@ Phân công sự kiện cho CHECKIN_STAFF chưa có bảng trong ERD và cần x
 | User Story | REQ / BR | API | Màn hình |
 | --- | --- | --- | --- |
 | US-M4-01 | REQ-21; BR-19, BR-20, BR-28, BR-38 | POST `/api/events/:eventId/checkins/scan` | Quét QR; kết quả check-in |
-| US-M4-02 | REQ-22; BR-19, BR-20, BR-28, BR-38 | POST `/api/events/:eventId/checkins/resolve` | Nhập mã vé thủ công; kết quả check-in |
-| US-M4-03 | REQ-21, REQ-22; BR-19, BR-20, BR-38 | GET `/api/events/:eventId/checkins` | Danh sách check-in |
-| US-M4-04 | REQ-23; BR-21, BR-38 | GET `/api/events/:eventId/report` | Báo cáo tham dự |
+| US-M4-02 | REQ-22; BR-19, BR-20, BR-28, BR-38 | POST `/api/events/:eventId/checkins/resolve` | Nhập mã vé thủ công; kết quả check-in; màn hình phụ trợ Danh sách check-in |
+| US-M4-03 | REQ-23; BR-21, BR-38 | GET `/api/events/:eventId/report` | Báo cáo tham dự |
 
 ## 8. Điểm cần xác nhận với BA
 
