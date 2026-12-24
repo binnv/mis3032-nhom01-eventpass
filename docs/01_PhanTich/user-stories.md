@@ -1,6 +1,6 @@
 # User Stories
 
-Người viết: mỗi thành viên viết story cho module của mình; An rà soát. Mẫu: **Là** [vai trò], **tôi muốn** [hành động] **để** [lợi ích]. Acceptance Criteria dạng Given/When/Then.
+Người viết: mỗi thành viên viết story cho module của mình; An (BA) rà soát. Bản tổng hợp M1–M5 cập nhật 24/12/2026.
 
 ## M1 – Đăng nhập, người dùng, phân quyền (Bin)
 
@@ -113,6 +113,7 @@ Người viết: mỗi thành viên viết story cho module của mình; An rà 
 - Các câu thông báo E-M4-01..06 là đề xuất của M4, chờ BA xác nhận lại (An đã off; đã ghi decision-log).
 - Màn hình Danh sách check-in là màn phụ trợ thuộc US-M4-02, không tách thành User Story riêng.
 - Căn cứ: REQ-21, REQ-22, REQ-23; BR-19, BR-20, BR-21, BR-28, BR-38.
+
 ## M5 – AI phản hồi và email (Đạt)
 
 **US-M5-01.** Là người tham dự đã check-in, tôi muốn gửi điểm và nhận xét sau sự kiện để Ban tổ chức hiểu trải nghiệm của tôi.
