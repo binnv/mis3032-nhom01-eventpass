@@ -24,7 +24,7 @@ Người viết: Nguyễn Đăng An (BA). Phiên bản 22/12/2026.
 | REQ-16 | Mỗi sự kiện được gắn với một đơn vị tổ chức | Trung bình | M2 | Ban tổ chức (giả định) | US-M2-01 |
 | REQ-17 | Người tham dự xem sự kiện đã công bố | Cao | M3 | Người tham dự (giả định) | Chưa có |
 | REQ-18 | Người tham dự đăng ký sự kiện bằng họ tên và email, không cần tài khoản | Cao | M3 | Đề bài | Chưa có |
-| REQ-19 | Hệ thống cấp vé QR cho mỗi đăng ký thành công | Cao | M3 | Đề bài | Chưa có |
+| REQ-19 | Hệ thống cấp vé QR duy nhất và cho phép tra cứu lại vé đã đăng ký | Cao | M3 | Đề bài | Chưa có |
 | REQ-20 | Ban tổ chức xem danh sách đăng ký của sự kiện | Cao | M3 | Ban tổ chức (giả định) | Chưa có |
 | REQ-21 | Nhân viên check-in quét vé QR, mục tiêu dưới 15 giây/người | Cao | M4 | Đề bài | Chưa có |
 | REQ-22 | Nhân viên check-in xử lý vé lỗi bằng cách tra cứu đăng ký | Trung bình | M4 | NV check-in (giả định) | Chưa có |
