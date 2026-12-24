@@ -1,6 +1,6 @@
 # User Stories
 
-Người viết: mỗi thành viên viết story cho module của mình; Đăng An rà soát. Mẫu: **Là** [vai trò], **tôi muốn** [hành động] **để** [lợi ích]. Acceptance Criteria dạng Given/When/Then.
+Người viết: mỗi thành viên viết story cho module của mình; An rà soát. Mẫu: **Là** [vai trò], **tôi muốn** [hành động] **để** [lợi ích]. Acceptance Criteria dạng Given/When/Then.
 
 ## M1 – Đăng nhập, người dùng, phân quyền (Bin)
 
@@ -30,7 +30,7 @@ Người viết: mỗi thành viên viết story cho module của mình; Đăng 
 - AC4: Given đơn vị đang Hoạt động, When chuyển sang Ngừng hoạt động, Then không còn trong danh sách chọn khi tạo sự kiện, sự kiện cũ giữ nguyên; khôi phục thì xuất hiện lại.
 - AC5: Given tên trùng đơn vị khác, When bấm Lưu, Then hiện “Tên đơn vị đã tồn tại. Vui lòng nhập tên khác.” (BR-36).
 
-## M2 – Sự kiện và phiên (Đăng An)
+## M2 – Sự kiện và phiên (An)
 
 **US-M2-01.** Là nhân viên Ban tổ chức, tôi muốn tạo và cập nhật sự kiện để quản lý thông tin ở một nơi.
 - AC1: Given đã nhập tên, giờ 08:00–17:00 ngày 12/01/2027, sức chứa 100 và chọn đơn vị tổ chức, When bấm Lưu, Then sự kiện có mã duy nhất, trạng thái DRAFT (BR-01, BR-08).
@@ -87,7 +87,7 @@ Người viết: mỗi thành viên viết story cho module của mình; Đăng 
 - AC4: Given màn hình dưới 768px, When mở danh sách, Then bảng thành thẻ dọc, không tràn ngang.
 - AC5: Given Ban tổ chức đơn vị A, When mở danh sách của sự kiện đơn vị B, Then trả lỗi 403 (BR-38).
 
-## M4 – Check-in và báo cáo (Đăng An viết thay Huân)
+## M4 – Check-in và báo cáo
 
 **US-M4-01.** Là nhân viên check-in, tôi muốn quét vé QR tại cửa để xác nhận người tham dự nhanh chóng.
 - AC1: Given vé hợp lệ chưa dùng của đúng sự kiện, When quét mã, Then trong dưới 15 giây hiện họ tên và “Check-in thành công”.
